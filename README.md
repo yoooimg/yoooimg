@@ -1,15 +1,10 @@
 ## Hi, I'm Kokou Germain Noumekpo
 
-I like solving real problems by turning them into software that works and
-that can be trusted to keep working.
+I like solving real problems by designing reliable software.
 
 - MSc in Computer Science at the **University of Milan**, curriculum
-  *Methods and Models for Software Design and Development* (in progress)
-- BSc in Computer Science at the **University of Parma**, with a thesis on
-  static analysis by abstract interpretation
-- Interested in reliable software: distributed systems, testing, and formal
-  verification
-- Looking for a **Java developer internship** in Milan
+  *Methods and Models for Software Design and Development* (in progress).
+- BSc in Computer Science at the **University of Parma**.
 
 ### Featured projects
 
