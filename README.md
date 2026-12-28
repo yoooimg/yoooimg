@@ -30,11 +30,11 @@ reuse the result.
 
 ### Tech
 
-- **Languages:** Java · Python · OCaml · Erlang · Scala
+- **Languages:** Java · Python · C · C++ · Scala · OCaml · Erlang
 - **Backend & distributed systems:** Spring Boot · REST · gRPC / Protobuf · MQTT
 - **Testing & quality:** JUnit 5 · Mockito · AssertJ · JaCoCo · PIT (mutation testing) · static analysis
 - **Formal methods:** Rocq (formerly Coq) · model checking · abstract interpretation (LiSA)
-- **Tools:** Git · Gradle · IntelliJ IDEA · VS Code · Linux
+- **Tools:** Git · Gradle · Maven · IntelliJ IDEA · VS Code · Eclipse · Linux
 
 ### Contact
 
